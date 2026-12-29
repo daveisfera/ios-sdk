@@ -16,6 +16,8 @@
 - Add `grayscale`
 - Add `imgSave(id:imageData:imgSaveFmt:)` for images that are already encoded, and `ImageConverter.compressHeatshrink`
 - Add `setWriteWithResponse`
+- `onUpdateAvailableCallback`: the update can be accepted later, for example after asking the user
+- Add `SdkGlassesUpdate.skip`, to connect to the glasses without installing an available update
 
 ### Fixes
 
